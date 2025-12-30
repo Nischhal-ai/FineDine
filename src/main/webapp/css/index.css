@@ -1,0 +1,94 @@
+body {
+    font-family: 'Inter', sans-serif;
+
+    background:
+        linear-gradient(120deg, rgba(255,154,158,0.4), rgba(250,208,196,0.4)),
+        url("images/food1.jpeg") center/cover no-repeat fixed;
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 100vh;
+    margin: 0;
+
+    /* Animation */
+    animation: moveBg 12s ease-in-out infinite alternate;
+}
+
+@keyframes moveBg {
+    0%   { background-position: center 0px; }
+    50%  { background-position: center 30px; }
+    100% { background-position: center -30px; }
+}
+
+        .login-container {
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 40px;
+            width: 350px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.4);
+            backdrop-filter: blur(5px);
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 25px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        input[type="email"], input[type="password"] {
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            outline: none;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+        input[type="email"]:focus, input[type="password"]:focus {
+            border-color: #ff5f6d;
+        }
+        input[type="submit"] {
+            background-color: #ff5f6d;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.1s;
+        }
+        input[type="submit"]:hover {
+            background-color: #ff3d4e;
+            transform: translateY(-1px);
+        }
+        .error-message {
+            color: red;
+            text-align: center;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+        .signup {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+            color: black;
+        }
+        .signup a {
+            color: #ff5f6d;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        .signup a:hover {
+            color: #ff3d4e;
+            text-decoration: underline;
+        }
